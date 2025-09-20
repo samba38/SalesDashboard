@@ -1,0 +1,29 @@
+
+
+
+@media screen and (max-width:767px) {
+    .Revenue-container{
+    background-color: white;
+    box-shadow: 5px 5px 10px gray;
+    padding: 40px;
+    width: 190vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 15px;
+    font-size: 28px;
+}
+}
+
+@media screen and (min-width:768px) {
+    .Revenue-container{
+    background-color: white;
+    box-shadow: 5px 5px 10px gray;
+    padding: 18px;
+    width: 80vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 15px;
+}
+}

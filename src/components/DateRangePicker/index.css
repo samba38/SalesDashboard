@@ -1,0 +1,68 @@
+
+
+
+@media screen and (max-width:767px) {
+    .datepicker-container{
+    background-color: white;
+    box-shadow: 5px 5px 10px gray;
+    width: 120vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 120px;
+    border-radius: 20px;
+}
+
+.datepicker-card{
+    margin: 20px;
+}
+
+.datepicker-label{
+    color: #37474F;
+    font-family: Roboto;
+    font-size: 20px;
+    margin: 6px;
+}
+
+.datepicker-input{
+    height: 35px;
+    width: 170px;
+    border-radius: 10px;
+    background-color: transparent;
+    border: 2px solid #37474F;
+    text-align: center;
+}
+}
+
+@media screen and (min-width:768px) {
+    .datepicker-container{
+    background-color: white;
+    box-shadow: 5px 5px 10px gray;
+    width: 90vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 85px;
+    border-radius: 20px;
+}
+
+.datepicker-card{
+    margin: 30px;
+}
+
+.datepicker-label{
+    color: #37474F;
+    font-family: Roboto;
+    font-size: 18px;
+    margin: 6px;
+}
+
+.datepicker-input{
+    height: 25px;
+    width: 150px;
+    border-radius: 10px;
+    background-color: transparent;
+    border: 2px solid #37474F;
+    text-align: center;
+}
+}

@@ -1,0 +1,407 @@
+
+@media screen and (max-width:767px) {
+    .sales-dashboard-heading{
+        color: #000;
+        font-family: Roboto;
+        font-size: 25px;
+        font-weight: 500;
+        text-align: center;
+        margin-top: 20px;
+    }
+    .dataPicker{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+.total-value-card{
+    display: flex;
+    justify-content: space-around;
+    
+}
+.total-revenu-card{
+    background-color: white;
+    height: 80px;
+    width: 280px;
+    color: black;
+    box-shadow: 5px 5px 10px gray;
+    margin: 25px;
+    border-radius: 15px;
+    padding: 5px;
+    
+}
+.revenu-heading{
+    color: #171615;
+    font-family: Roboto;
+    font-size: 15px;
+    text-align: center;
+}
+
+
+.total-average-card{
+    background-color: white;
+    height: 80px;
+    width: 280px;
+    color: black;
+    box-shadow: 5px 5px 10px gray;
+    margin: 25px;
+    border-radius: 15px;
+    padding: 5px;
+}
+
+.avg-heading{
+    color: #171615;
+    font-family: Roboto;
+    font-size: 15px;
+    text-align: center;
+}
+
+.total-revenu-heading{
+    font-family: Roboto;
+    font-size: 17px;
+    color: #0D47A1;
+    text-align: center;
+}
+
+.total-orders-card{
+    background-color: white;
+    height: 80px;
+    width: 280px;
+    color: black;
+    box-shadow: 5px 5px 10px gray;
+    margin: 25px;
+    border-radius: 15px;
+    padding: 5px;
+}
+.total-orders-heading{
+    color: #171615;
+    font-family: Roboto;
+    font-size: 15px;
+    text-align: center;
+}
+.total-orders{
+    font-family: Roboto;
+    font-size: 17px;
+    color: #0D47A1;
+    text-align: center;
+}
+
+.total-average-heading{
+    font-family: Roboto;
+    font-size: 17px;
+    color: #0D47A1;
+    text-align: center;
+}
+
+.top-product-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+}
+
+.top-product-container{
+    background-color: white;
+    box-shadow: 5px 5px 10px gray;
+    padding: 20px;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 15px;
+    
+}
+
+.top-product-label{
+    background-color: #898989;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 15px;
+    padding: 5px;
+}
+
+.top-10-product-heading{
+    color: #171615;
+    font-family: Roboto;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.top-product-id{
+    color: #171615;
+    font-family: Roboto;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.top-product-sold{
+    color: #171615;
+    font-family: Roboto;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.top-customer-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+}
+
+.top-customer-container{
+    background-color: white;
+    box-shadow: 5px 5px 10px gray;
+    padding: 20px;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 15px;
+}
+
+.top-10-customer-heading{
+    color: #171615;
+    font-family: Roboto;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.top-customer-label{
+    background-color: #898989;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 15px;
+    padding: 5px;
+}
+
+.top-customer-id{
+     color: #171615;
+    font-family: Roboto;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.top-customer-sold{
+    color: #171615;
+    font-family: Roboto;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.Revenue{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+}
+
+.loading-heading{
+    text-align: center;
+    font-family: Roboto;
+    font-size: 40px;
+    color: green;
+}
+}
+
+@media screen and (min-width:768px) {
+    .sales-dashboard-heading{
+        color: #000;
+        font-family: Roboto;
+        font-size: 25px;
+        font-weight: 500;
+        text-align: center;
+        margin-top: 20px;
+    }
+    .dataPicker{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+.total-value-card{
+    display: flex;
+    justify-content: space-around;
+    
+}
+.total-revenu-card{
+    background-color: white;
+    height: 90px;
+    width: 270px;
+    color: black;
+    box-shadow: 5px 5px 10px gray;
+    margin: 25px;
+    border-radius: 15px;
+    
+}
+.revenu-heading{
+    color: #171615;
+    font-family: Roboto;
+    font-size: 20px;
+    text-align: center;
+}
+
+
+.total-average-card{
+    background-color: white;
+    height: 90px;
+    width: 270px;
+    color: black;
+    box-shadow: 5px 5px 10px gray;
+    margin: 25px;
+    border-radius: 15px;
+}
+
+.avg-heading{
+    color: #171615;
+    font-family: Roboto;
+    font-size: 20px;
+    text-align: center;
+}
+
+.total-revenu-heading{
+    font-family: Roboto;
+    font-size: 25px;
+    color: #0D47A1;
+    text-align: center;
+}
+
+.total-orders-card{
+    background-color: white;
+    height: 90px;
+    width: 270px;
+    color: black;
+    box-shadow: 5px 5px 10px gray;
+    margin: 25px;
+    border-radius: 15px;
+}
+.total-orders-heading{
+    color: #171615;
+    font-family: Roboto;
+    font-size: 20px;
+    text-align: center;
+}
+.total-orders{
+    font-family: Roboto;
+    font-size: 25px;
+    color: #0D47A1;
+    text-align: center;
+}
+
+.total-average-heading{
+    font-family: Roboto;
+    font-size: 25px;
+    color: #0D47A1;
+    text-align: center;
+}
+
+.top-product-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+}
+
+.top-product-container{
+    background-color: white;
+    box-shadow: 5px 5px 10px gray;
+    padding: 18px;
+    width: 80vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 15px;
+    
+}
+
+.top-product-label{
+    background-color: #898989;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 15px;
+    padding: 5px;
+}
+
+.top-10-product-heading{
+    color: #171615;
+    font-family: Roboto;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.top-product-id{
+    color: #171615;
+    font-family: Roboto;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.top-product-sold{
+    color: #171615;
+    font-family: Roboto;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.top-customer-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+}
+
+.top-customer-container{
+    background-color: white;
+    box-shadow: 5px 5px 10px gray;
+    padding: 18px;
+    width: 80vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 15px;
+}
+
+.top-10-customer-heading{
+    color: #171615;
+    font-family: Roboto;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.top-customer-label{
+    background-color: #898989;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 15px;
+    padding: 5px;
+}
+
+.top-customer-id{
+     color: #171615;
+    font-family: Roboto;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.top-customer-sold{
+    color: #171615;
+    font-family: Roboto;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.Revenue{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+}
+
+.loading-heading{
+    text-align: center;
+    font-family: Roboto;
+    font-size: 40px;
+    color: green;
+}
+}
